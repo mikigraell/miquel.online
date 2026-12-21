@@ -1,7 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
-<rect x="12" y="2" width="8" height="3" fill="#303744"/><rect x="11" y="5" width="10" height="3" fill="#c18a4b"/><rect x="13" y="8" width="6" height="7" fill="#a9c1cb"/><rect x="11" y="14" width="10" height="3" fill="#d8e6e8"/>
-<path fill="#303744" d="M13 14h6v3h4v3h3v7h-2v3H8v-3H6v-7h3v-3h4z"/>
-<path fill="#d7e8e8" d="M13 16h6v3h4v3h2v5H7v-5h2v-3h4z"/>
-<path fill="#8c3cc2" d="M8 23h16v4H8z"/><rect x="10" y="21" width="12" height="2" fill="#b54be1"/><rect x="12" y="24" width="3" height="2" fill="#df82f4"/><rect x="18" y="25" width="3" height="2" fill="#d56aef"/>
-<rect x="5" y="10" width="2" height="2" fill="#a64be0"/><rect x="4" y="11" width="4" height="1" fill="#a64be0"/><rect x="25" y="13" width="2" height="2" fill="#a64be0"/><rect x="24" y="14" width="4" height="1" fill="#a64be0"/><rect x="7" y="17" width="2" height="2" fill="#a64be0"/><rect x="6" y="18" width="4" height="1" fill="#a64be0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+<!-- cork and neck -->
+<path fill="#342b34" d="M25 4h14v4h3v7H22V8h3z"/>
+<path fill="#b77b45" d="M26 6h12v4h2v3H24v-3h2z"/>
+<path fill="#e1ae69" d="M27 7h7v3h-7z"/>
+<path fill="#b9d0d5" d="M25 15h14v11h-3v6h-8v-6h-3z"/>
+<path fill="#eaf0e8" d="M28 16h4v12h-4z"/>
+<!-- glass body -->
+<path fill="#273342" d="M25 29h14v4h5v5h5v16h-4v5H19v-5h-4V38h5v-5h5z"/>
+<path fill="#dbe8e4" d="M27 31h10v4h5v5h5v13h-4v4H21v-4h-4V40h5v-5h5z"/>
+<path fill="#a9c2ce" d="M37 33h3v5h5v4h-4v-4h-4zM20 42h3v9h-3z"/>
+<!-- potion -->
+<path fill="#6c2c9f" d="M20 44h24v4h3v8H17v-8h3z"/>
+<path fill="#a33bd0" d="M22 42h20v4h3v4H19v-4h3z"/>
+<path fill="#d66cf0" d="M23 43h7v3h-7zM21 49h4v3h-4zm15 4h5v2h-5z"/>
+<path fill="#f0a3f4" d="M26 49h3v3h-3zM36 46h3v3h-3z"/>
+<!-- sparkles and leaves -->
+<path fill="#8d42c7" d="M8 19h4v4H8zM6 21h8v2H6zM49 17h4v4h-4zM47 19h8v2h-8z"/>
+<path fill="#667e45" d="M13 34h6v4h-6zm-3 4h6v4h-6zm36-5h6v4h-6zm3 4h5v4h-5z"/>
+<path fill="#a2b75d" d="M12 34h4v3h-4zm38-1h4v3h-4z"/>
 </svg>
