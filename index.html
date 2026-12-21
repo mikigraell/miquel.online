@@ -159,9 +159,8 @@ dialog .eyebrow{font-size:8px;letter-spacing:1.3px}
 .home-card:focus-visible,.dialog-close:focus-visible{outline:3px solid #b16b3f;outline-offset:4px}
 .home-card-flower{font-size:25px;line-height:1;margin-bottom:24px}
 .flower-gold{color:#c3a23b}.flower-rust{color:#bd5b45}.flower-lilac{color:#9472a8}
-.home-card-flower.forge{color:#b16b3f;font-size:30px}
-.home-card-flower.heart{color:#bd5b45;font-size:29px}
-.home-card-flower.alchemy{color:#9472a8;font-size:31px}
+.home-card-icon{display:block;width:52px;height:52px;object-fit:contain;image-rendering:pixelated;margin-bottom:24px}
+@media(max-width:760px){.home-card-icon{width:46px;height:46px;margin-bottom:16px}}
 .home-card-kicker,.dialog-kicker{
   font:700 8px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
   letter-spacing:1.1px;color:#77745e;
@@ -225,21 +224,21 @@ dialog .eyebrow{font-size:8px;letter-spacing:1.3px}
 
 <section class="home-cards" aria-label="Explore the site">
   <button class="home-card" type="button" data-open="practice">
-    <span class="home-card-flower forge" aria-hidden="true">⚒</span>
+    <img class="home-card-icon" src="/assets/forge.svg" alt="" aria-hidden="true">
     <span class="home-card-kicker">01 / PROFESSIONAL LIFE</span>
     <span class="home-card-title">PRACTICE</span>
     <span class="home-card-copy">My work across intellectual property, technology and AI.</span>
     <span class="home-card-link">EXPLORE <span aria-hidden="true">↗</span></span>
   </button>
   <button class="home-card" type="button" data-open="passions">
-    <span class="home-card-flower heart" aria-hidden="true">♥</span>
+    <img class="home-card-icon" src="/assets/heart.svg" alt="" aria-hidden="true">
     <span class="home-card-kicker">02 / OUTSIDE WORK</span>
     <span class="home-card-title">PASSIONS</span>
     <span class="home-card-copy">Music, vinyl, DJ sets, Pokémon, Bitcoin, mountains and more.</span>
     <span class="home-card-link">EXPLORE <span aria-hidden="true">↗</span></span>
   </button>
   <button class="home-card" type="button" data-open="projects">
-    <span class="home-card-flower alchemy" aria-hidden="true">⚗</span>
+    <img class="home-card-icon" src="/assets/alchemy.svg" alt="" aria-hidden="true">
     <span class="home-card-kicker">03 / PERSONAL PROJECTS</span>
     <span class="home-card-title">PROJECTS</span>
     <span class="home-card-copy">Things I've made, ideas I'm working on, and experiments along the way.</span>
