@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 704">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1672d0"/><stop offset="1" stop-color="#62b4ed"/></linearGradient>
+ <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#3d7c3d"/><stop offset=".55" stop-color="#285b36"/><stop offset="1" stop-color="#173f32"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e5b879"/><stop offset="1" stop-color="#a96c45"/></linearGradient>
+ <pattern id="pixel" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h2v2H0z" fill="#fff" opacity=".08"/></pattern>
+</defs>
+<rect width="1536" height="704" fill="url(#sky)"/>
+<!-- clouds -->
+<g fill="#f7eddf"><path d="M40 118h48V94h48V70h72v24h36v24h42v24H40zM520 185h36v-24h48v-24h72v24h36v24h42v24H520zM1080 82h42V58h60V34h84v24h48v24h46v24h-280z"/></g>
+<g fill="#c7d9e8"><path d="M62 142h210v10H62zM545 209h190v9H545zM1100 106h258v10h-258z"/></g>
+<!-- distant ridges -->
+<path fill="#3c7cae" d="M0 460 120 390 220 408 360 342 490 388 620 330 760 395 880 325 1010 380 1160 310 1310 370 1430 320 1536 370v334H0z"/>
+<path fill="#6596b7" d="m0 500 145-65 115 24 150-77 122 42 122-61 120 65 130-69 110 58 135-76 132 48 155-53v368H0z"/>
+<!-- main mesa -->
+<path fill="#244c37" d="M400 704V480l62-34 46-62 76-22 52-78 93-17 63-74 98-18 58-70 113-20 84 42 55 80 82 24 55 84 78 35 65 104v326z"/>
+<path fill="url(#mount)" d="M425 704V492l65-48 38-59 81-25 55-79 88-20 65-72 97-20 62-70 107-16 82 40 56 77 84 24 54 80 78 39 61 91v270z"/>
+<!-- sunlit cliffs in horizontal pixel bands -->
+<g fill="#bd8352">
+<path d="m505 451 40-48 79-22 42-74 69-17-12 26-61 20-40 68-80 22-25 34zM670 337l57-76 86-17 59-66 89-17-4 23-80 18-56 68-91 22-37 45zM940 209l55-61 93-17 68 33-9 19-64-23-77 17-44 46zM1155 289l50-30 70 17 51 59-12 18-49-48-65-11-34 18zM1320 416l60-22 75 37 35 57-18 7-35-43-70-27-47 15z"/>
+</g>
+<g fill="#e1a56a"><path d="m530 402 22-25 47-14-18 19-42 14zM700 276l42-51 49-9-33 25-41 45zM980 170l28-28 48-8-30 19zM1200 274l36-9 37 17-40-4z"/></g>
+<!-- forest pixel canopy -->
+<g fill="#38743b">
+<path d="M440 535h80v-24h48v-24h54v24h48v-24h72v24h48v-24h54v24h60v-24h70v24h60v-24h70v24h52v-24h65v24h70v-24h58v24h40v169H440z"/>
+</g>
+<g fill="#579343">
+<path d="M470 520h42v-20h35v20h40v-18h48v18h44v-18h42v18h47v-20h42v20h50v-18h44v18h42v-18h50v18h43v-20h40v20h47v-18h43v18h52v-20h42v20h45v-18h37v18h25v120H470z"/>
+</g>
+<g fill="#8cae4e">
+<path d="M480 557h24v-12h24v12h24v-12h24v12h32v-12h24v12h38v-12h24v12h30v-12h24v12h35v-12h25v12h34v-12h24v12h34v-12h24v12h32v-12h25v12h34v-12h24v12h35v-12h25v12h34v-12h24v12h35v-12h24v12h30v-12h24v12h35v-12h24v12h30v-12h24v12h26v88H480z"/>
+</g>
+<!-- waterfall -->
+<path fill="#e5f4ed" d="M1040 440h34v18h-14v42h-12v45h-14v-45h6z"/>
+<path fill="#80d4e8" d="M1050 447h12v64h-8v39h-8v-39h4z"/>
+<!-- foreground valley and fields -->
+<path fill="#a5a84c" d="M0 590h370l90-30h180l90 26h806v118H0z"/>
+<path fill="#d2bd5e" d="M0 627h390l90-28h110l70 22h180l95-26h601v109H0z"/>
+<path fill="#718f43" d="M0 668h1536v36H0z"/>
+<g fill="#e8d27a"><path d="M70 620h140v8H70zM265 644h180v8H265zM510 615h115v8H510zM760 647h180v8H760zM1050 616h160v8h-160zM1290 648h180v8h-180z"/></g>
+<!-- village clustered at foot of hill -->
+<g stroke="#704b3b" stroke-width="5">
+<g fill="url(#stone)">
+<path d="M630 585h112v76H630zM740 555h132v106H740zM860 576h105v85H860zM960 534h150v127H960zM1095 575h124v86h-124zM1200 550h108v111h-108zM1310 584h105v77h-105zM545 620h90v41h-90zM710 646h130v42H710zM1010 645h118v43h-118zM1160 646h140v42h-140z"/>
+</g>
+<g fill="#a84f35" stroke="none">
+<path d="m620 585 65-43 67 43zM730 555l75-50 77 50zM850 576l60-42 62 42zM950 534l85-56 85 56zM1085 575l70-48 70 48zM1190 550l65-43 65 43zM1300 584l62-42 63 42zM535 620l55-34 55 34z"/>
+</g>
+<g fill="#f3d9a8" stroke="none">
+<path d="M680 606h12v25h-12zM790 581h14v32h-14zM1010 563h15v32h-15zM1150 600h13v28h-13zM1240 576h13v29h-13zM1360 605h12v24h-12z"/>
+</g>
+<g fill="#273c45" stroke="none">
+<path d="M681 605h8v23h-8zM793 581h8v28h-8zM1014 563h8v28h-8zM1153 600h7v24h-7zM1243 576h7v25h-7zM1363 605h7v20h-7z"/>
+</g>
+</g>
+<!-- church tower -->
+<g stroke="#704b3b" stroke-width="5">
+<path fill="#e7c28c" d="M1015 490h68v145h-68z"/>
+<path fill="#ad5738" d="m1008 491 41-34 42 34z"/>
+<path fill="#f0d7a8" d="M1030 462h38v-50h-38z"/>
+<path fill="#a94f35" d="m1024 412 25-24 25 24z"/>
+<path fill="#283a43" stroke="none" d="M1040 430h8v23h-8zM1054 430h8v23h-8z"/>
+<path fill="#f4d9a9" d="M1045 388h8v-22h-8z"/>
+</g>
+<!-- foreground flowers and rocks -->
+<g fill="#786b5d"><path d="M0 674h110v30H0zM1400 671h136v33h-136zM1230 660h90v44h-90z"/></g>
+<g fill="#c9b69b"><path d="M0 670h64v12H0zM1420 668h78v12h-78zM1250 657h45v10h-45z"/></g>
+<g fill="#f3d65e"><path d="M80 660h8v-16h8v16h8v8H80zM390 666h8v-14h8v14h8v8h-24zM1450 650h8v-16h8v16h8v8h-24z"/></g>
+<g fill="#e8a7c7"><path d="M1320 662h8v-16h8v16h8v8h-24zM1350 680h8v-16h8v16h8v8h-24z"/></g>
+<!-- discreet dotted trail, no labels baked into art -->
+<path d="M735 634C820 598 855 566 925 536S1020 482 1110 438 1215 374 1275 325" fill="none" stroke="#fff1d2" stroke-width="10" stroke-dasharray="2 18" stroke-linecap="square"/>
+<path d="M735 634C820 598 855 566 925 536S1020 482 1110 438 1215 374 1275 325" fill="none" stroke="#e4a64d" stroke-width="4" stroke-dasharray="2 18" stroke-linecap="square"/>
+<rect width="1536" height="704" fill="url(#pixel)"/>
+</svg>
