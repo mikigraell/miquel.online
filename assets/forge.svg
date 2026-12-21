@@ -1,6 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
-<rect x="10" y="2" width="12" height="3" fill="#26313b"/><rect x="8" y="5" width="16" height="3" fill="#4a505b"/><rect x="6" y="8" width="20" height="3" fill="#62616a"/><rect x="4" y="11" width="24" height="3" fill="#4a505b"/><rect x="3" y="14" width="26" height="3" fill="#303744"/><rect x="5" y="17" width="22" height="3" fill="#252d39"/><rect x="4" y="20" width="24" height="3" fill="#55515a"/><rect x="2" y="23" width="28" height="4" fill="#383d49"/><rect x="6" y="27" width="20" height="3" fill="#252d39"/>
-<rect x="9" y="14" width="14" height="7" fill="#a34c27"/><rect x="11" y="13" width="10" height="2" fill="#f2a13b"/><rect x="13" y="11" width="6" height="3" fill="#ffd45c"/><rect x="14" y="15" width="4" height="5" fill="#ffdf72"/><rect x="12" y="19" width="8" height="2" fill="#e8752d"/>
-<rect x="22" y="18" width="7" height="2" fill="#d2c4ad"/><rect x="24" y="16" width="3" height="2" fill="#d2c4ad"/><rect x="23" y="20" width="8" height="2" fill="#7e8791"/><rect x="25" y="22" width="5" height="2" fill="#555d69"/>
-<rect x="2" y="24" width="5" height="2" fill="#77834d"/><rect x="25" y="25" width="5" height="2" fill="#77834d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+<!-- stone forge -->
+<path fill="#252c38" d="M12 5h40v5h5v9h-5v7h-5v8H17v-8h-5v-7H7v-9h5z"/>
+<path fill="#68636b" d="M16 10h32v5h5v7h-5v7H16v-7h-5v-7h5z"/>
+<path fill="#9a8277" d="M18 10h8v5h-8zm12 0h8v5h-8zm12 0h6v5h-6zM12 17h8v5h-8zm32 0h9v5h-9z"/>
+<path fill="#3c414d" d="M17 29h30v6H17zM12 35h40v7H12zM7 42h50v7H7zM11 49h42v6H11z"/>
+<!-- fire chamber -->
+<path fill="#241f2b" d="M21 25h22v4h5v12H16V29h5z"/>
+<path fill="#b94d25" d="M22 35h20v6H22z"/>
+<path fill="#ef8a2e" d="M25 31h5v-5h5v5h5v10H25z"/>
+<path fill="#ffd45c" d="M30 33h5v-5h3v7h3v6H30z"/>
+<path fill="#fff0a0" d="M32 34h4v6h-4z"/>
+<!-- anvil -->
+<path fill="#242d3a" d="M17 43h29v4h-5v5H25v-5h-8z"/>
+<path fill="#aeb6bd" d="M15 40h32v4H15zM21 38h21v2H21z"/>
+<path fill="#66727e" d="M25 47h13v5H25zM21 52h21v3H21z"/>
+<!-- hammer -->
+<path fill="#b8753e" d="M46 35h4v15h-4zM43 32h10v4H43z"/>
+<path fill="#d7d0c3" d="M42 29h13v4H42zM45 26h8v3h-8z"/>
+<!-- moss and stones -->
+<path fill="#596b45" d="M5 48h7v4H5zm46 2h8v4h-8zM9 55h8v3H9zm37 0h10v3H46z"/>
+<path fill="#b08b70" d="M7 42h5v6H7zm44 0h6v6h-6z"/>
 </svg>
