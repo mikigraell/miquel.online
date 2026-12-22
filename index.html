@@ -414,6 +414,29 @@ body>main{position:relative;width:100%;height:100vh;height:100svh;min-height:0;o
  .home-card-copy{font-size:12px}
 }
 
+
+/* Slightly more inset and larger homepage cards */
+.home-cards{left:clamp(48px,8vw,116px);width:clamp(370px,33vw,490px);gap:18px}
+.home-card{height:158px;padding:19px 24px;grid-template-columns:76px minmax(0,1fr);column-gap:20px}
+.home-card-icon{width:72px;height:72px}
+.home-card-kicker{font-size:9.5px;line-height:1.55}
+.home-card-title{font-size:17px;line-height:1.4;margin:6px 0}
+.home-card-copy{font-size:15px;line-height:1.55;max-width:36ch}
+@media(max-width:760px){
+ .home-cards{left:22px;width:min(330px,78vw);gap:11px}
+ .home-card{height:120px;padding:12px 14px;grid-template-columns:52px minmax(0,1fr);column-gap:12px}
+ .home-card-icon{width:50px;height:50px}
+ .home-card-kicker{font-size:7.5px}
+ .home-card-title{font-size:12px;margin:3px 0}
+ .home-card-copy{font-size:11px;line-height:1.45}
+}
+@media(max-height:650px) and (min-width:761px){
+ .home-cards{gap:9px}
+ .home-card{height:126px;padding:12px 17px}
+ .home-card-icon{width:56px;height:56px}
+ .home-card-copy{font-size:13px}
+}
+
 </style>
 </head>
 <body>
