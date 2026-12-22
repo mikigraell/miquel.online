@@ -437,6 +437,25 @@ body>main{position:relative;width:100%;height:100vh;height:100svh;min-height:0;o
  .home-card-copy{font-size:13px}
 }
 
+
+/* CV timeline — warm paper, editorial chronology */
+.home-dialog.cv-dialog{width:min(900px,calc(100% - 36px));max-height:88vh;max-height:88svh;overflow-y:auto;padding:clamp(24px,4vw,48px);background:#f2ead8;color:#263b2d;border:1px solid #c9b99a;box-shadow:10px 10px 0 rgba(25,59,43,.2)}
+.cv-dialog .dialog-kicker{color:#98724c;letter-spacing:2px}
+.cv-dialog h2{font:700 clamp(25px,3vw,38px)/1.2 Georgia,serif;letter-spacing:-.7px;margin:12px 40px 10px 0}
+.cv-dialog #dialog-copy{font:15px/1.7 Georgia,serif;color:#687064;margin:0 0 28px}
+.cv-section{margin-top:30px}
+.cv-section-title{font:700 10px/1.4 ui-monospace,monospace;letter-spacing:2px;color:#a06c43;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid #d9cdb8}
+.cv-timeline{position:relative;margin-left:5px;padding-left:28px;border-left:1px solid #c5b69d}
+.cv-entry{position:relative;padding:0 0 25px;max-width:720px}
+.cv-entry:last-child{padding-bottom:4px}
+.cv-entry:before{content:"";position:absolute;left:-34px;top:4px;width:10px;height:10px;border-radius:50%;background:#a96e43;border:3px solid #f2ead8;box-shadow:0 0 0 1px #a96e43}
+.cv-entry.current:before{background:#52734d;box-shadow:0 0 0 1px #52734d}
+.cv-entry time{display:block;font:700 9px/1.5 ui-monospace,monospace;letter-spacing:1px;color:#9a704c;margin-bottom:5px}
+.cv-entry h4{font:700 19px/1.25 Georgia,serif;color:#263b2d;margin:0 0 4px}
+.cv-entry p{font:13px/1.65 Georgia,serif;color:#62695e;margin:3px 0 0}
+.cv-entry p.cv-role{font:700 12px/1.5 Arial,sans-serif;color:#465847}
+@media(max-width:600px){.home-dialog.cv-dialog{width:calc(100% - 20px);max-height:92svh;padding:25px 20px}.cv-dialog h2{font-size:29px}.cv-entry h4{font-size:17px}.cv-entry p{font-size:12px}.cv-timeline{padding-left:22px}.cv-entry:before{left:-28px}}
+
 </style>
 </head>
 <body>
@@ -507,19 +526,48 @@ body>main{position:relative;width:100%;height:100vh;height:100svh;min-height:0;o
     button.addEventListener('click', () => {
       const item = content[button.dataset.open];
       if (!item) return;
-      document.getElementById('dialog-kicker').textContent = item.kicker;
-      document.getElementById('dialog-title').textContent = item.title;
-      document.getElementById('dialog-copy').textContent = item.copy;
       const list = document.getElementById('dialog-items');
       list.replaceChildren();
-      const wrapper = document.createElement('div');
-      wrapper.className = 'dialog-list';
-      item.items.forEach((label) => {
-        const tag = document.createElement('span');
-        tag.textContent = label;
-        wrapper.appendChild(tag);
-      });
-      list.appendChild(wrapper);
+      dialog.classList.toggle('cv-dialog', button.dataset.open === 'practice');
+      if (button.dataset.open === 'practice') {
+        document.getElementById('dialog-kicker').textContent = 'CURRICULUM VITAE';
+        document.getElementById('dialog-title').textContent = 'My CV';
+        document.getElementById('dialog-copy').textContent = 'A timeline of the work, studies and experiences that have shaped my path.';
+        list.innerHTML = `
+          <section class="cv-section" aria-label="Professional experience">
+            <h3 class="cv-section-title">EXPERIENCE</h3>
+            <div class="cv-timeline">
+              <article class="cv-entry current"><time datetime="2025-04-02">02 APR 2025 — PRESENT</time><h4>Nebius</h4><p class="cv-role">Legal Counsel</p><p>Working at the intersection of intellectual property, technology and AI infrastructure.</p></article>
+              <article class="cv-entry"><time datetime="2022-01">JAN 2022 — JUN 2024</time><h4>Baker McKenzie</h4><p class="cv-role">Associate · IPTech Department</p><p>Advised international clients on trademarks and IP rights, disputes, IP agreements, data protection and emerging AI regulation.</p></article>
+              <article class="cv-entry"><time datetime="2021-01">JAN 2021 — DEC 2021</time><h4>Roca Junyent</h4><p class="cv-role">Intern · Intellectual Property</p><p>Worked on copyright and trademark infringement, opposition proceedings, IP contracts and licensing.</p></article>
+              <article class="cv-entry"><time datetime="2020-03">MAR 2020 — JUN 2020</time><h4>DAE Gabinet Laboral</h4><p class="cv-role">Legal Assistant</p><p>Supported employment regulation procedures, extraordinary self-employment subsidies and unemployment benefits.</p></article>
+              <article class="cv-entry"><time datetime="2019-09">SEP 2019 — DEC 2019</time><h4>Blanco y Negro Music</h4><p class="cv-role">Intern · Publishing Department</p><p>Worked with music publishing catalogues, copyright ownership, licensing and international label agreements.</p></article>
+              <article class="cv-entry"><time datetime="2019-06">JUN 2019 — JUL 2019</time><h4>LT-Legal Intellectual Property</h4><p class="cv-role">Intern</p><p>Assisted with trademark applications, patent infringement matters and personal data protection actions.</p></article>
+            </div>
+          </section>
+          <section class="cv-section" aria-label="Education">
+            <h3 class="cv-section-title">EDUCATION</h3>
+            <div class="cv-timeline">
+              <article class="cv-entry"><time datetime="2020-09">SEP 2020 — OCT 2021</time><h4>ESADE Business & Law School</h4><p class="cv-role">Double Master · Legal Practice and ICT Law, Social Networks & Intellectual Property</p></article>
+              <article class="cv-entry"><time datetime="2015-09">SEP 2015 — MAY 2020</time><h4>ESADE Business & Law School</h4><p class="cv-role">Law Degree and Bachelor in Global Governance</p></article>
+              <article class="cv-entry"><time datetime="2020-01">JAN 2020 — MAY 2020</time><h4>Benjamin N. Cardozo School of Law</h4><p class="cv-role">Exchange Programme · US Law, Music Law, Copyright, Design & Art Law</p></article>
+              <article class="cv-entry"><time datetime="2018-06">JUN 2018</time><h4>Fletcher School of Diplomacy</h4><p class="cv-role">International Use of Force and Peace Operations</p></article>
+              <article class="cv-entry"><time datetime="2011-09">SEP 2011 — JUN 2017</time><h4>Municipal Conservatory of Barcelona</h4><p class="cv-role">Professional Grade · Clarinet</p></article>
+            </div>
+          </section>`;
+      } else {
+        document.getElementById('dialog-kicker').textContent = item.kicker;
+        document.getElementById('dialog-title').textContent = item.title;
+        document.getElementById('dialog-copy').textContent = item.copy;
+        const wrapper = document.createElement('div');
+        wrapper.className = 'dialog-list';
+        item.items.forEach((label) => {
+          const tag = document.createElement('span');
+          tag.textContent = label;
+          wrapper.appendChild(tag);
+        });
+        list.appendChild(wrapper);
+      }
       dialog.showModal();
     });
   });
