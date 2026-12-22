@@ -524,6 +524,10 @@ body>main{position:relative;width:100%;height:100vh;height:100svh;min-height:0;o
   };
   document.querySelectorAll('[data-open]').forEach((button) => {
     button.addEventListener('click', () => {
+      if (button.dataset.open === 'practice') {
+        window.location.href = '/practice.html';
+        return;
+      }
       const item = content[button.dataset.open];
       if (!item) return;
       const list = document.getElementById('dialog-items');
