@@ -1,134 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My CV — miquel.online</title>
-<meta name="description" content="Miquel Graell's professional experience and education.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice — miquel.online</title>
+<meta name="description" content="Professional experience and education in the Practice room of miquel.online.">
 <style>
-:root{--paper:#f2ead8;--ink:#263b2d;--muted:#697064;--rust:#a96e43;--line:#c9b99f;--green:#52734d}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}
-.page{max-width:1440px;margin:0 auto;padding:clamp(28px,5vw,68px) clamp(22px,6vw,88px) 72px}
-.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(48px,8vw,100px)}
-.back{font:500 11px "DM Mono",monospace;letter-spacing:1px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rust);padding-bottom:5px}
-.site{font:500 11px "DM Mono",monospace;color:#8a806e}
-.eyebrow{font:500 10px "DM Mono",monospace;letter-spacing:2px;color:var(--rust);margin:0 0 16px}
-h1{font:600 clamp(42px,7vw,82px)/.98 "Playfair Display",Georgia,serif;letter-spacing:-2px;margin:0}
-.intro{max-width:670px;font:16px/1.75 "Playfair Display",Georgia,serif;color:var(--muted);margin:22px 0 0}
-.section{margin-top:clamp(64px,9vw,112px)}
-.section-head{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:36px}
-.section-head h2{font:500 11px "DM Mono",monospace;letter-spacing:2px;margin:0;color:var(--rust)}
-.section-head span{font:13px "Playfair Display",Georgia,serif;color:#8a806e}
-.timeline-wrap{position:relative;padding:30px 0 8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-color:#b9a98e transparent;scrollbar-width:thin}
-.timeline{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);grid-auto-columns:minmax(220px,1fr);gap:0;min-width:max-content;padding:0 8px 18px}
-.timeline:before{content:"";position:absolute;left:8px;right:8px;top:10px;height:1px;background:var(--line)}
-.event{position:relative;width:clamp(220px,22vw,280px);padding:36px 28px 10px 0;white-space:normal}
-.event:before{content:"";position:absolute;top:4px;left:0;width:12px;height:12px;border-radius:50%;background:var(--rust);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--rust)}
-.event.current:before{background:var(--green);box-shadow:0 0 0 1px var(--green)}
-.date{font:500 9px/1.5 "DM Mono",monospace;letter-spacing:1px;color:#98724c;margin:0 0 12px}
-.event h3{font:600 23px/1.2 "Playfair Display",Georgia,serif;margin:0 0 7px}
-.role{font:600 12px/1.5 "DM Sans",sans-serif;color:#465847;margin:0 0 10px}
-.event p:last-child{font:13px/1.7 "DM Sans",sans-serif;color:var(--muted);margin:0}
-.education .event{width:clamp(230px,24vw,300px)}
-.education .event h3{font-size:20px}
-.footer-note{font:11px "DM Mono",monospace;color:#8a806e;margin-top:64px}
-@media(max-width:640px){.topbar{margin-bottom:56px}.intro{font-size:15px}.timeline-wrap{margin-right:-22px}.event{width:235px;padding-right:24px}.section-head{margin-bottom:20px}}
+:root{--ink:#39251c;--rust:#8d4827;--gold:#e5b46d;--paper:#f4d49b;--muted:#795c42;--line:#b47b45}
+html,body{width:100%;height:100%;margin:0;overflow:hidden}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:#33231f url('/assets/practice-forge.svg') center center/cover no-repeat}
+.scene{position:relative;width:100%;height:100vh;height:100svh;overflow:hidden}
+.back{position:absolute;left:clamp(16px,2.4vw,38px);top:clamp(16px,2.5vh,28px);z-index:5;color:#f5d69c;text-decoration:none;font:700 10px/1.4 ui-monospace,monospace;letter-spacing:1px;text-shadow:2px 2px #321d16}
+.back:hover{color:#fff0c9}
+.board{position:absolute;left:25%;right:7%;top:26%;bottom:7%;padding:clamp(18px,2.2vw,34px) clamp(18px,2.6vw,42px);background:linear-gradient(180deg,#f9dfa9 0%,#edc27f 100%);border:9px solid #8b4b28;outline:4px solid #d69a55;box-shadow:0 10px 0 #3b241b, inset 0 0 0 4px rgba(255,244,204,.45),inset 0 0 28px rgba(130,72,32,.18);overflow:hidden}
+.board:before,.board:after{content:"";position:absolute;left:10px;right:10px;height:7px;background:repeating-linear-gradient(90deg,rgba(130,70,34,.16) 0 4px,transparent 4px 12px);pointer-events:none}
+.board:before{top:9px}.board:after{bottom:9px}
+.board-head{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 0 clamp(16px,2.5vh,28px)}
+.board-head:before,.board-head:after{content:"";height:3px;flex:1;max-width:180px;background:#a86a38;box-shadow:0 3px #dca35d}
+.board-head h1{margin:0;padding:7px 25px;border:4px solid #9a5a31;background:#f6d69d;box-shadow:3px 3px 0 #c18a4f;font:bold clamp(18px,2.1vw,29px)/1.1 Georgia,serif;letter-spacing:2px;text-align:center}
+.section{margin:0 0 clamp(16px,2vh,24px)}
+.section-title{display:flex;align-items:center;gap:12px;margin:0 0 9px;color:#8d4827;font:700 10px/1.3 ui-monospace,monospace;letter-spacing:2px}
+.section-title:after{content:"";height:1px;background:#b7834e;flex:1}
+.track-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#a96d3c transparent;padding:8px 4px 12px;overscroll-behavior-x:contain}
+.track{display:flex;position:relative;min-width:max-content;gap:0;padding:0 12px 0}
+.track:before{content:"";position:absolute;left:12px;right:12px;top:10px;height:4px;background:#8e522e;box-shadow:0 2px #d8a15c}
+.event{position:relative;width:clamp(190px,18vw,245px);padding:29px 20px 4px 0;white-space:normal}
+.event:before{content:"";position:absolute;top:4px;left:0;width:13px;height:13px;background:#f7d99e;border:4px solid #8e522e;box-shadow:0 0 0 2px #e8bb78;z-index:1}
+.event.current:before{background:#e87826;border-color:#78381e;box-shadow:0 0 0 3px #f7d99e,0 0 0 5px #a95a2e}
+.date{margin:0 0 7px;color:#8a4c29;font:700 9px/1.45 ui-monospace,monospace;letter-spacing:.5px}
+.event h3{margin:0 0 5px;font:bold 17px/1.15 Georgia,serif;color:#3c281e}
+.role{margin:0 0 6px;color:#68452d;font:700 10px/1.4 Arial,sans-serif}
+.event p:last-child{margin:0;color:#684f3a;font:11px/1.45 Arial,sans-serif;max-width:31ch}
+.education .event{width:clamp(200px,19vw,260px)}
+.education .event h3{font-size:15px}
+.education .event p:last-child{display:none}
+.hint{position:absolute;right:22px;bottom:13px;color:#8c613b;font:9px ui-monospace,monospace;letter-spacing:.7px}
+@media(max-width:760px){
+ body{background-position:34% center}
+ .back{top:12px;left:14px}
+ .board{left:5%;right:5%;top:19%;bottom:5%;padding:16px 14px;border-width:6px;outline-width:2px}
+ .board-head{margin-bottom:18px}
+ .board-head h1{font-size:19px;padding:6px 16px}
+ .section{margin-bottom:20px}
+ .event{width:205px;padding-right:18px}
+ .event h3{font-size:16px}
+ .event p:last-child{font-size:10px}
+ .education .event{width:210px}
+ .hint{font-size:8px;right:12px;bottom:8px}
+}
+@media(max-height:650px) and (min-width:761px){
+ .board{top:24%;bottom:5%;padding-top:12px;padding-bottom:12px}
+ .board-head{margin-bottom:10px}
+ .section{margin-bottom:8px}
+ .event{padding-top:25px}
+ .event p:last-child{font-size:10px}
+}
 </style>
 </head>
 <body>
-<main class="page">
-  <nav class="topbar" aria-label="Page navigation">
-    <a class="back" href="/">← BACK TO HOME</a>
-    <span class="site">miquel.online</span>
-  </nav>
-  <header>
-    <p class="eyebrow">PRACTICE / PROFESSIONAL LIFE</p>
-    <h1>My CV</h1>
-    <p class="intro">A timeline of the work, studies and experiences that have shaped my path — from early beginnings in Barcelona to intellectual property, technology and AI.</p>
-  </header>
-
-  <section class="section" aria-labelledby="experience-title">
-    <div class="section-head"><h2 id="experience-title">EXPERIENCE</h2><span>Professional journey</span></div>
-    <div class="timeline-wrap" tabindex="0" aria-label="Horizontal timeline of professional experience. Scroll horizontally to explore.">
-      <div class="timeline">
-        <article class="event current">
-          <p class="date">02 APR 2025 — PRESENT</p>
-          <h3>Nebius</h3>
-          <p class="role">Legal Counsel</p>
-          <p>Working at the intersection of intellectual property, technology and AI infrastructure.</p>
-        </article>
-        <article class="event">
-          <p class="date">JAN 2022 — JUN 2024</p>
-          <h3>Baker McKenzie</h3>
-          <p class="role">Associate · IPTech Department</p>
-          <p>Advised international clients on trademarks and IP rights, disputes, IP agreements, data protection and emerging AI regulation.</p>
-        </article>
-        <article class="event">
-          <p class="date">JAN 2021 — DEC 2021</p>
-          <h3>Roca Junyent</h3>
-          <p class="role">Intern · Intellectual Property</p>
-          <p>Worked on copyright and trademark infringement, opposition proceedings, IP contracts and licensing.</p>
-        </article>
-        <article class="event">
-          <p class="date">MAR 2020 — JUN 2020</p>
-          <h3>DAE Gabinet Laboral</h3>
-          <p class="role">Legal Assistant</p>
-          <p>Supported employment regulation procedures, extraordinary self-employment subsidies and unemployment benefits.</p>
-        </article>
-        <article class="event">
-          <p class="date">SEP 2019 — DEC 2019</p>
-          <h3>Blanco y Negro Music</h3>
-          <p class="role">Intern · Publishing Department</p>
-          <p>Worked with music publishing catalogues, copyright ownership, licensing and international label agreements.</p>
-        </article>
-        <article class="event">
-          <p class="date">JUN 2019 — JUL 2019</p>
-          <h3>LT-Legal</h3>
-          <p class="role">Intern · Intellectual Property</p>
-          <p>Assisted with trademark applications, patent infringement matters and personal data protection actions.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section education" aria-labelledby="education-title">
-    <div class="section-head"><h2 id="education-title">EDUCATION</h2><span>Academic background</span></div>
-    <div class="timeline-wrap" tabindex="0" aria-label="Horizontal timeline of education. Scroll horizontally to explore.">
-      <div class="timeline">
-        <article class="event">
-          <p class="date">SEP 2020 — OCT 2021</p>
-          <h3>ESADE Business &amp; Law School</h3>
-          <p class="role">Double Master · Legal Practice and ICT Law, Social Networks &amp; Intellectual Property</p>
-        </article>
-        <article class="event">
-          <p class="date">SEP 2015 — MAY 2020</p>
-          <h3>ESADE Business &amp; Law School</h3>
-          <p class="role">Law Degree and Bachelor in Global Governance</p>
-        </article>
-        <article class="event">
-          <p class="date">JAN 2020 — MAY 2020</p>
-          <h3>Benjamin N. Cardozo School of Law</h3>
-          <p class="role">Exchange Programme · US Law, Music Law, Copyright, Design &amp; Art Law</p>
-        </article>
-        <article class="event">
-          <p class="date">JUN 2018</p>
-          <h3>Fletcher School of Diplomacy</h3>
-          <p class="role">International Use of Force and Peace Operations</p>
-        </article>
-        <article class="event">
-          <p class="date">SEP 2011 — JUN 2017</p>
-          <h3>Municipal Conservatory of Barcelona</h3>
-          <p class="role">Professional Grade · Clarinet</p>
-        </article>
-      </div>
-    </div>
-  </section>
-  <p class="footer-note">MIQUEL.ONLINE · PRACTICE</p>
+<main class="scene">
+<a class="back" href="/">← LEAVE WORKSHOP</a>
+<section class="board" aria-label="Curriculum vitae timeline">
+<header class="board-head"><h1>MY CV</h1></header>
+<section class="section" aria-labelledby="experience-title">
+<h2 class="section-title" id="experience-title">EXPERIENCE</h2>
+<div class="track-wrap" tabindex="0" aria-label="Horizontal timeline of professional experience">
+<div class="track">
+<article class="event current"><p class="date">02 APR 2025 — PRESENT</p><h3>Nebius</h3><p class="role">Legal Counsel</p><p>Working at the intersection of intellectual property, technology and AI infrastructure.</p></article>
+<article class="event"><p class="date">JAN 2022 — JUN 2024</p><h3>Baker McKenzie</h3><p class="role">Associate · IPTech Department</p><p>Advised international clients on trademarks, IP rights, disputes, agreements and data protection.</p></article>
+<article class="event"><p class="date">JAN 2021 — DEC 2021</p><h3>Roca Junyent</h3><p class="role">Intern · Intellectual Property</p><p>Copyright and trademark infringement, opposition proceedings, IP contracts and licensing.</p></article>
+<article class="event"><p class="date">MAR 2020 — JUN 2020</p><h3>DAE Gabinet Laboral</h3><p class="role">Legal Assistant</p><p>Employment regulation procedures, self-employment subsidies and unemployment benefits.</p></article>
+<article class="event"><p class="date">SEP 2019 — DEC 2019</p><h3>Blanco y Negro Music</h3><p class="role">Intern · Publishing Department</p><p>Music publishing catalogues, copyright ownership, licensing and label agreements.</p></article>
+<article class="event"><p class="date">JUN 2019 — JUL 2019</p><h3>LT-Legal</h3><p class="role">Intern · Intellectual Property</p><p>Trademark applications, patent infringement matters and data protection actions.</p></article>
+</div></div></section>
+<section class="section education" aria-labelledby="education-title">
+<h2 class="section-title" id="education-title">EDUCATION</h2>
+<div class="track-wrap" tabindex="0" aria-label="Horizontal timeline of education">
+<div class="track">
+<article class="event"><p class="date">SEP 2020 — OCT 2021</p><h3>ESADE Business &amp; Law School</h3><p class="role">Double Master · Legal Practice and ICT Law, Social Networks &amp; Intellectual Property</p></article>
+<article class="event"><p class="date">SEP 2015 — MAY 2020</p><h3>ESADE Business &amp; Law School</h3><p class="role">Law Degree and Bachelor in Global Governance</p></article>
+<article class="event"><p class="date">JAN 2020 — MAY 2020</p><h3>Benjamin N. Cardozo School of Law</h3><p class="role">Exchange Programme · US Law, Music Law, Copyright, Design &amp; Art Law</p></article>
+<article class="event"><p class="date">JUN 2018</p><h3>Fletcher School of Diplomacy</h3><p class="role">International Use of Force and Peace Operations</p></article>
+<article class="event"><p class="date">SEP 2011 — JUN 2017</p><h3>Municipal Conservatory of Barcelona</h3><p class="role">Professional Grade · Clarinet</p></article>
+</div></div></section>
+<p class="hint">SCROLL HORIZONTALLY TO EXPLORE →</p>
+</section>
 </main>
-</body>
-</html>
+</body></html>
