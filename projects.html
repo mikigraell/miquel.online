@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — miquel.online</title>
+<meta name="description" content="A small alchemy laboratory for ideas, experiments and independent projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#101d19;--deep:#172a23;--green:#294337;--gold:#d8b779;--cream:#f3e8d0;--muted:#b7b49d;--wood:#68452f;--wood-light:#986b43;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box}html{min-height:100%;background:var(--night)}body{margin:0;min-height:100vh;color:var(--cream);font-family:var(--sans);background:radial-gradient(ellipse at 50% 24%,#294537 0,#1b3028 38%,#101d19 78%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#d8b779 1px,transparent 1px);background-size:47px 47px;mask-image:linear-gradient(to bottom,black,transparent 78%)}
+a{color:inherit;text-decoration:none}.lab{position:relative;max-width:1440px;margin:auto;padding:28px clamp(22px,6vw,88px) 80px;min-height:100vh}
+.topbar{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}.back{font:500 10px var(--mono);letter-spacing:1.5px;color:#e1c994;transition:color .2s}.back:hover{color:#fff}.sigil{width:42px;height:42px;border:1px solid #a88b5d;border-radius:50%;display:grid;place-items:center;color:var(--gold);font:20px var(--serif);box-shadow:0 0 24px #d8b77922}
+.intro{text-align:center;padding:clamp(54px,9vh,100px) 0 42px}.eyebrow{font:500 9px var(--mono);letter-spacing:3px;color:var(--gold);text-transform:uppercase}.intro h1{font:600 clamp(38px,6vw,76px)/1.04 var(--serif);letter-spacing:-1.8px;margin:17px 0 15px;color:#f5e9d1}.intro p{max-width:570px;margin:0 auto;color:#c1c5b4;font:14px/1.8 var(--sans)}
+.lab-scene{position:relative;max-width:1160px;margin:0 auto;padding:24px 24px 36px;background:linear-gradient(180deg,#17271f99,#0f1b17aa);border:1px solid #b9955a55;box-shadow:0 25px 90px #0005,inset 0 0 80px #d6b06b0a}
+.lab-scene:before,.lab-scene:after{content:"";position:absolute;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#c59b5c22,transparent);pointer-events:none}.lab-scene:before{left:0}.lab-scene:after{right:0;transform:scaleX(-1)}
+.shelf-label{display:flex;justify-content:space-between;align-items:center;padding:0 12px 14px;color:#c5b28a;font:9px var(--mono);letter-spacing:1.7px;text-transform:uppercase}.shelf-label span:last-child{color:#879789}
+.shelf{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:12px 22px 0;min-height:350px;align-items:end}
+.shelf:after{content:"";position:absolute;left:0;right:0;bottom:0;height:18px;background:linear-gradient(180deg,#a77b4c,#6d482f 45%,#3e2a20);border-top:2px solid #c39b65;box-shadow:0 12px 20px #0008, inset 0 2px #e2bd7a55}
+.bracket{position:absolute;bottom:15px;width:17px;height:48px;background:linear-gradient(90deg,#543725,#9b7047,#503321);z-index:0}.bracket.left{left:12%}.bracket.right{right:12%}
+.potion{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;min-height:315px;padding:8px 8px 24px;border:1px solid transparent;background:transparent;color:inherit;cursor:pointer;text-align:center;transition:transform .25s ease,filter .25s ease}
+.potion:hover,.potion:focus-visible{transform:translateY(-9px);filter:drop-shadow(0 0 18px var(--glow))}.potion:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
+.flask{width:min(100%,170px);height:220px;overflow:visible;filter:drop-shadow(0 12px 12px #0008)}
+.potion-name{margin:12px 0 5px;font:600 11px var(--mono);letter-spacing:1.3px;color:#f4e8d1;text-transform:uppercase}.potion-type{font:9px var(--mono);letter-spacing:1px;color:#b8ad91;text-transform:uppercase}.potion-status{margin-top:9px;font:8px var(--mono);letter-spacing:1.2px;color:var(--glow);text-transform:uppercase}
+.glow-amber{--glow:#d7a54f}.glow-violet{--glow:#a88bd6}.glow-cyan{--glow:#66c8c0}.glow-rose{--glow:#d98276}
+.shelf-foot{display:flex;justify-content:space-between;gap:18px;padding:19px 12px 0;color:#829187;font:9px/1.6 var(--mono);letter-spacing:.7px}
+.note{max-width:1160px;margin:28px auto 0;display:flex;justify-content:center;gap:12px;align-items:center;color:#aab5a8;font:10px var(--mono);letter-spacing:.6px;text-align:center}.note:before,.note:after{content:"";height:1px;width:48px;background:#a88b5d66}
+.dialog{width:min(470px,calc(100% - 28px));padding:32px;background:#f2e7d0;color:#25382d;border:1px solid #b9955a;box-shadow:0 24px 90px #0009}.dialog::backdrop{background:#07110edb;backdrop-filter:blur(4px)}.dialog button{float:right;border:0;background:none;color:#344a3c;font-size:25px;cursor:pointer}.dialog .eyebrow{color:#987344}.dialog h2{font:600 29px var(--serif);margin:14px 0 10px}.dialog p{font:14px/1.8 var(--sans);color:#586354}.dialog .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:22px}.dialog .tags span{background:#e2d6bd;padding:7px 9px;font:9px var(--mono);color:#52604f}
+@media(max-width:850px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:8px 8px 0}.potion{min-height:285px}.lab-scene{padding:18px 12px 28px}.flask{height:185px;width:145px}.shelf:after{height:14px}.bracket{display:none}}
+@media(max-width:480px){.intro{padding-top:55px}.intro p{font-size:13px;padding:0 12px}.shelf{gap:4px}.potion{min-height:250px;padding:6px 2px 20px}.flask{height:150px;width:118px}.potion-name{font-size:9px;letter-spacing:.7px}.potion-type{font-size:8px}.potion-status{font-size:7px}.shelf-label{font-size:8px;padding:0 4px 12px}.shelf-foot{font-size:8px;padding-left:4px;padding-right:4px}.lab{padding-left:14px;padding-right:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="lab">
+  <nav class="topbar" aria-label="Breadcrumb"><a class="back" href="/">← BACK TO MIQUEL.ONLINE</a><div class="sigil" aria-hidden="true">✳</div></nav>
+  <header class="intro"><p class="eyebrow">THE ALCHEMY LABORATORY · ROOM 03</p><h1>Projects</h1><p>Ideas become experiments. Experiments become things. A collection of work in progress, kept here on the shelf until they're ready to leave the laboratory.</p></header>
+  <section class="lab-scene" aria-label="Alchemy laboratory shelf of projects">
+    <div class="shelf-label"><span>Cabinet of curiosities</span><span>Inventory · 04 compounds</span></div>
+    <div class="shelf">
+      <span class="bracket left" aria-hidden="true"></span><span class="bracket right" aria-hidden="true"></span>
+      <a class="potion glow-amber" href="/market-intelligence.html" aria-label="Open Market Intelligence project">
+        <svg class="flask" viewBox="0 0 180 230" role="img" aria-label="Amber potion bottle">
+          <defs><linearGradient id="glassA" x1="0" x2="1"><stop stop-color="#f8e3b2" stop-opacity=".7"/><stop offset=".22" stop-color="#fff" stop-opacity=".15"/><stop offset=".72" stop-color="#9d6834" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".48"/></linearGradient><linearGradient id="liquidA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7cf70"/><stop offset="1" stop-color="#a95b27"/></linearGradient></defs>
+          <path d="M70 18h40v30l10 15c17 25 27 43 27 91 0 30-20 47-67 47s-67-17-67-47c0-48 10-66 27-91l10-15V18z" fill="#d9e3ce" fill-opacity=".12" stroke="#e8d7b6" stroke-width="3"/>
+          <path d="M27 126q63-15 126 0v28q0 38-63 38t-63-38z" fill="url(#liquidA)" opacity=".92"/>
+          <path d="M27 126q63-15 126 0" fill="none" stroke="#ffe8a6" stroke-width="3"/>
+          <path d="M70 18h40v30H70z" fill="#9b653a" stroke="#e7c68e" stroke-width="2"/><path d="M66 12h48v10H66z" rx="2" fill="#6e452b" stroke="#d7b57c" stroke-width="2"/>
+          <path d="M45 75q-17 33-15 62" fill="none" stroke="#fff4d9" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+          <circle cx="106" cy="145" r="5" fill="#fff1ba" opacity=".75"/><circle cx="84" cy="163" r="3" fill="#fff1ba" opacity=".65"/>
+          <rect x="38" y="92" width="104" height="59" rx="3" fill="#f2e4c7" stroke="#9b754a" stroke-width="2"/><text x="90" y="114" text-anchor="middle" fill="#533b29" font-family="Georgia" font-size="12" font-weight="bold">MARKET</text><text x="90" y="128" text-anchor="middle" fill="#533b29" font-family="Georgia" font-size="12" font-weight="bold">INTELLIGENCE</text><path d="M60 137h60" stroke="#b48b55"/>
+        </svg>
+        <span class="potion-name">Market Intelligence</span><span class="potion-type">Quant · Crypto markets</span><span class="potion-status">↗ Explore compound</span>
+      </a>
+      <button class="potion glow-violet" type="button" data-project="homilia">
+        <svg class="flask" viewBox="0 0 180 230" role="img" aria-label="Violet potion bottle"><defs><linearGradient id="liquidB" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5a5ee"/><stop offset="1" stop-color="#694a9b"/></linearGradient></defs><path d="M70 18h40v30l10 15c17 25 27 43 27 91 0 30-20 47-67 47s-67-17-67-47c0-48 10-66 27-91l10-15V18z" fill="#d9e3ce" fill-opacity=".12" stroke="#e8d7b6" stroke-width="3"/><path d="M27 120q63-13 126 0v34q0 38-63 38t-63-38z" fill="url(#liquidB)"/><path d="M27 120q63-13 126 0" fill="none" stroke="#e7d7ff" stroke-width="3"/><path d="M70 18h40v30H70z" fill="#9b653a" stroke="#e7c68e" stroke-width="2"/><path d="M66 12h48v10H66z" fill="#6e452b" stroke="#d7b57c" stroke-width="2"/><path d="M45 75q-17 33-15 62" fill="none" stroke="#fff4d9" stroke-width="5" stroke-linecap="round" opacity=".55"/><rect x="38" y="92" width="104" height="59" rx="3" fill="#f2e4c7" stroke="#9b754a" stroke-width="2"/><text x="90" y="126" text-anchor="middle" fill="#533b29" font-family="Georgia" font-size="17" font-weight="bold">HOMILIA</text><path d="M60 137h60" stroke="#b48b55"/></svg>
+        <span class="potion-name">Homilia</span><span class="potion-type">Analog · Digital diary</span><span class="potion-status">In the making</span>
+      </button>
+      <button class="potion glow-cyan" type="button" data-project="bemy">
+        <svg class="flask" viewBox="0 0 180 230" role="img" aria-label="Teal potion bottle"><defs><linearGradient id="liquidC" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#80e2d3"/><stop offset="1" stop-color="#247b79"/></linearGradient></defs><path d="M70 18h40v30l10 15c17 25 27 43 27 91 0 30-20 47-67 47s-67-17-67-47c0-48 10-66 27-91l10-15V18z" fill="#d9e3ce" fill-opacity=".12" stroke="#e8d7b6" stroke-width="3"/><path d="M27 130q63-16 126 0v24q0 38-63 38t-63-38z" fill="url(#liquidC)"/><path d="M27 130q63-16 126 0" fill="none" stroke="#c5fff3" stroke-width="3"/><path d="M70 18h40v30H70z" fill="#9b653a" stroke="#e7c68e" stroke-width="2"/><path d="M66 12h48v10H66z" fill="#6e452b" stroke="#d7b57c" stroke-width="2"/><path d="M45 75q-17 33-15 62" fill="none" stroke="#fff4d9" stroke-width="5" stroke-linecap="round" opacity=".55"/><rect x="38" y="92" width="104" height="59" rx="3" fill="#f2e4c7" stroke="#9b754a" stroke-width="2"/><text x="90" y="126" text-anchor="middle" fill="#533b29" font-family="Georgia" font-size="18" font-weight="bold">BEMY</text><path d="M60 137h60" stroke="#b48b55"/></svg>
+        <span class="potion-name">BeMy</span><span class="potion-type">Marketplace · Events</span><span class="potion-status">In the making</span>
+      </button>
+      <button class="potion glow-rose" type="button" data-project="oddminute">
+        <svg class="flask" viewBox="0 0 180 230" role="img" aria-label="Rose potion bottle"><defs><linearGradient id="liquidD" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f2a69a"/><stop offset="1" stop-color="#a4474c"/></linearGradient></defs><path d="M70 18h40v30l10 15c17 25 27 43 27 91 0 30-20 47-67 47s-67-17-67-47c0-48 10-66 27-91l10-15V18z" fill="#d9e3ce" fill-opacity=".12" stroke="#e8d7b6" stroke-width="3"/><path d="M27 124q63-14 126 0v30q0 38-63 38t-63-38z" fill="url(#liquidD)"/><path d="M27 124q63-14 126 0" fill="none" stroke="#ffe0d6" stroke-width="3"/><path d="M70 18h40v30H70z" fill="#9b653a" stroke="#e7c68e" stroke-width="2"/><path d="M66 12h48v10H66z" fill="#6e452b" stroke="#d7b57c" stroke-width="2"/><path d="M45 75q-17 33-15 62" fill="none" stroke="#fff4d9" stroke-width="5" stroke-linecap="round" opacity=".55"/><rect x="38" y="92" width="104" height="59" rx="3" fill="#f2e4c7" stroke="#9b754a" stroke-width="2"/><text x="90" y="120" text-anchor="middle" fill="#533b29" font-family="Georgia" font-size="11" font-weight="bold">ODD</text><text x="90" y="134" text-anchor="middle" fill="#533b29" font-family="Georgia" font-size="11" font-weight="bold">MINUTE</text><path d="M60 141h60" stroke="#b48b55"/></svg>
+        <span class="potion-name">Odd Minute</span><span class="potion-type">Media · Experiments</span><span class="potion-status">Brewing</span>
+      </button>
+    </div>
+    <div class="shelf-foot"><span>✦ FORMULAE IN PROGRESS</span><span>HANDLE WITH CURIOSITY</span></div>
+  </section>
+  <p class="note">Select a bottle to discover what is brewing inside</p>
+</main>
+<dialog class="dialog" id="project-dialog"><button type="button" aria-label="Close dialog">×</button><p class="eyebrow" id="dialog-kicker">PROJECT NOTES</p><h2 id="dialog-title"></h2><p id="dialog-copy"></p><div class="tags" id="dialog-tags"></div></dialog>
+<script>
+(() => {
+ const data={
+  homilia:{title:'Homilia',copy:'A digital diary built around the feeling of analogue handwriting. The idea is to turn personal notes into a handwritten archive, with the possibility of printing a book at the end of each year.',tags:['Analog-first','Handwriting','Personal archive']},
+  bemy:{title:'BeMy',copy:'An event vendor marketplace designed to help people discover and compare venues and suppliers for celebrations, weddings and gatherings.',tags:['Marketplace','Events','Discovery']},
+  oddminute:{title:'Odd Minute',copy:'A small media experiment exploring how useful, carefully packaged ideas can travel through short-form content and become an independent media business.',tags:['Media','Short-form','Experiments']}
+ };
+ const dialog=document.getElementById('project-dialog');
+ document.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>{
+  const item=data[button.dataset.project];if(!item)return;
+  document.getElementById('dialog-title').textContent=item.title;
+  document.getElementById('dialog-copy').textContent=item.copy;
+  const tags=document.getElementById('dialog-tags');tags.replaceChildren();
+  item.tags.forEach(label=>{const span=document.createElement('span');span.textContent=label;tags.appendChild(span)});
+  dialog.showModal();
+ }));
+ dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+})();
+</script>
+</body>
+</html>
