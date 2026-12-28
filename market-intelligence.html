@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Intelligence — miquel.online</title>
+<meta name="description" content="A quantitative crypto market intelligence system for swing trading research and decision support.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#172b35;--muted:#667780;--paper:#f5f4ef;--white:#fffefa;--line:#deded5;--accent:#b66d43;--green:#3d6c5a;--blue:#416b82;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Manrope',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{max-width:1240px;margin:auto;padding:0 clamp(22px,5vw,72px)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font:10px var(--mono);letter-spacing:1.2px;color:#667780}.crumb{display:flex;gap:13px;align-items:center}.crumb a:hover{color:var(--accent)}.nav-right{color:#89918d}
+.hero{padding:clamp(65px,10vw,128px) 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}.eyebrow{font:500 10px var(--mono);letter-spacing:2px;color:var(--accent);text-transform:uppercase}.hero h1{font:800 clamp(42px,6vw,76px)/1.02 var(--display);letter-spacing:-3px;margin:18px 0 22px;max-width:720px}.hero-copy{font:17px/1.8 var(--sans);color:#566a72;max-width:640px}.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}.pill{padding:8px 11px;border:1px solid #d5d8d1;border-radius:3px;color:#4f6269;font:9px var(--mono);letter-spacing:.6px;text-transform:uppercase;background:#faf9f5}.visual{position:relative;min-height:330px;background:linear-gradient(145deg,#19323a,#244a4b 55%,#a36b48);border-radius:4px;overflow:hidden;box-shadow:0 22px 50px #19323a22}.visual:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,#e0b77833,transparent 55%),linear-gradient(120deg,transparent 45%,#ffffff0d 45.2%,transparent 46%)}.orb{position:absolute;width:170px;height:170px;border:1px solid #e8c68a88;border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%);box-shadow:0 0 0 24px #d8b7790b,0 0 0 48px #d8b77909,0 0 50px #e6bd7055}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #e8c68a66;border-radius:50%;inset:20px -35px;transform:rotate(38deg)}.orb:after{transform:rotate(-38deg)}.orb-core{position:absolute;inset:42px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c8,#d59b52 28%,#7d583d 70%,#1b3337);box-shadow:0 0 45px #e8bd6d88}.visual-label{position:absolute;bottom:22px;left:24px;right:24px;display:flex;justify-content:space-between;color:#f2e2c6;font:9px var(--mono);letter-spacing:1.2px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:100px}.stat{padding:22px 20px 22px 0}.stat strong{display:block;font:700 26px var(--display);letter-spacing:-1px}.stat span{font:9px var(--mono);letter-spacing:1px;color:#75848a;text-transform:uppercase}
+section.content{padding:0 0 96px}.section-head{display:grid;grid-template-columns:.7fr 1.3fr;gap:50px;margin-bottom:34px}.section-head h2{font:700 clamp(28px,3.8vw,42px)/1.15 var(--display);letter-spacing:-1.5px;margin:0}.section-head p{margin:0;color:#617179;font:15px/1.8 var(--sans);max-width:650px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--white);border:1px solid var(--line);padding:24px;min-height:190px}.card small{font:9px var(--mono);letter-spacing:1px;color:var(--accent)}.card h3{font:700 18px var(--display);margin:14px 0 9px}.card p{font:13px/1.7 var(--sans);color:#65757a;margin:0}.architecture{background:#e9ece6;padding:80px 0;margin-bottom:92px}.architecture .section-head{margin-bottom:38px}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:stretch}.flow-item{background:#f9faf6;border:1px solid #d6ddd4;padding:18px 15px;position:relative;min-height:132px}.flow-item b{display:block;font:700 12px var(--display);margin:10px 0 7px}.flow-item span{font:11px/1.6 var(--sans);color:#68777a}.flow-num{font:9px var(--mono);color:var(--accent)}
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:60px}.scope h3{font:700 20px var(--display);margin:0 0 16px}.scope ul{padding:0;margin:0;list-style:none}.scope li{padding:12px 0;border-top:1px solid var(--line);font:13px/1.6 var(--sans);color:#596d73}.scope li strong{color:var(--ink);font-weight:600}.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.phase{padding:22px;background:#fffefa;border:1px solid var(--line)}.phase .week{font:9px var(--mono);color:var(--accent);letter-spacing:1px}.phase h3{font:700 17px var(--display);margin:10px 0}.phase p{font:12px/1.7 var(--sans);color:#65757a;margin:0}
+.footer-cta{padding:30px 0 75px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center;color:#738087;font:10px var(--mono);letter-spacing:.7px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding-top:65px}.visual{min-height:260px}.stats{grid-template-columns:repeat(2,1fr);margin-bottom:70px}.section-head{grid-template-columns:1fr;gap:14px}.cards{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.scope{grid-template-columns:1fr;gap:36px}.roadmap{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){nav{height:64px}.hero h1{letter-spacing:-2px}.hero-copy{font-size:15px}.cards,.roadmap{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.flow-item{min-height:120px}.stat strong{font-size:23px}.footer-cta{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="crumb"><a href="/">MIQUEL.ONLINE</a><span>/</span><a href="/projects.html">PROJECTS</a><span>/</span><span>MARKET INTELLIGENCE</span></div><span class="nav-right">PROJECT 01 · RESEARCH & DEVELOPMENT</span></nav>
+<header class="hero">
+<div><p class="eyebrow">QUANTITATIVE RESEARCH · CRYPTO MARKETS</p><h1>Market intelligence, not market noise.</h1><p class="hero-copy">A personal market intelligence system designed to scan crypto markets, identify swing-trading setups and turn complex market data into clear, evidence-led decisions. Built to observe, explain and learn — never to trade on its own.</p><div class="meta"><span class="pill">CEX + DEX</span><span class="pill">Swing trading</span><span class="pill">Observe only</span><span class="pill">In development</span></div></div>
+<div class="visual" role="img" aria-label="Abstract market intelligence orb"><div class="orb"><div class="orb-core"></div></div><div class="visual-label"><span>MIS / SYSTEM 001</span><span>DATA → SIGNAL → CONTEXT</span></div></div>
+</header>
+<div class="stats"><div class="stat"><strong>300</strong><span>Monitored assets · max</span></div><div class="stat"><strong>1W–1H</strong><span>Multi-timeframe</span></div><div class="stat"><strong>24/7</strong><span>Market monitoring</span></div><div class="stat"><strong>0</strong><span>Automated trades</span></div></div>
+<section class="content">
+<div class="section-head"><h2>The idea</h2><p>Markets produce more information than a person can reasonably monitor. MIS is intended to continuously observe a curated universe of liquid crypto assets, classify market conditions and surface only the situations worth investigating. The goal is not more signals. It is better context — including a clear “no trade” when conditions are poor.</p></div>
+<div class="cards">
+<article class="card"><small>01 / DISCOVER</small><h3>Scan the universe</h3><p>Track up to 300 selected assets across centralized exchanges and decentralized liquidity pools, subject to eligibility and data-quality filters.</p></article>
+<article class="card"><small>02 / CLASSIFY</small><h3>Read the regime</h3><p>Classify conditions as bullish, bearish, range-bound, transitional or unknown across weekly, daily and intraday timeframes.</p></article>
+<article class="card"><small>03 / EXPLAIN</small><h3>Surface opportunities</h3><p>Detect structured setups, define invalidation and targets, and explain the evidence behind each candidate without pretending a score is a probability.</p></article>
+</div>
+</section>
+</div>
+<section class="architecture">
+<div class="wrap">
+<div class="section-head"><h2>How it works</h2><p>A modular system separates deterministic quantitative calculations from AI interpretation. The model can explain, challenge and summarize the evidence; it cannot invent prices, rewrite indicators or execute orders.</p></div>
+<div class="flow">
+<div class="flow-item"><span class="flow-num">01 / INPUT</span><b>Market data</b><span>CEX prices, DEX pools, volume, liquidity and selected external context.</span></div>
+<div class="flow-item"><span class="flow-num">02 / PROCESS</span><b>Data engine</b><span>Normalize, validate, timestamp and store observations.</span></div>
+<div class="flow-item"><span class="flow-num">03 / QUANT</span><b>Signal engine</b><span>Regimes, technical features, setups, confluence and risk levels.</span></div>
+<div class="flow-item"><span class="flow-num">04 / INTELLIGENCE</span><b>AI analyst</b><span>Interpret context, identify contradictions and write concise briefings.</span></div>
+<div class="flow-item"><span class="flow-num">05 / OUTPUT</span><b>Dashboard</b><span>Opportunities, no-trade states, history and meaningful alerts.</span></div>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section class="content">
+<div class="section-head"><h2>What it looks for</h2><p>The first version will focus on a small set of transparent, testable setup families. Each strategy will have its own rules, version and validation history.</p></div>
+<div class="cards">
+<article class="card"><small>SETUP 01</small><h3>Trend pullback</h3><p>Potential continuation after a controlled retracement within an established trend.</p></article>
+<article class="card"><small>SETUP 02</small><h3>Breakout & retest</h3><p>A move through a meaningful level followed by a test that can confirm or invalidate the breakout.</p></article>
+<article class="card"><small>SETUP 03</small><h3>Range reversal</h3><p>Potential rejection near range extremes, only when the broader regime supports range conditions.</p></article>
+<article class="card"><small>SETUP 04</small><h3>Momentum expansion</h3><p>Volatility and volume expansion following a period of compression.</p></article>
+<article class="card"><small>CONTROL</small><h3>Risk auditor</h3><p>Checks liquidity, invalidation, reward-to-risk, data quality and contradictory evidence.</p></article>
+<article class="card"><small>OUTPUT</small><h3>Long · Short · Chop · Wait</h3><p>A useful system must be comfortable staying inactive when the evidence is inconclusive.</p></article>
+</div>
+</section>
+<section class="content">
+<div class="section-head"><h2>Scope & principles</h2><p>The project starts deliberately narrow in its decision-making, even if the market coverage is broad. It is a research instrument, not an autonomous trading agent.</p></div>
+<div class="scope">
+<div><h3>Included</h3><ul><li><strong>CEX + DEX:</strong> exchange instruments and indexed liquidity pools.</li><li><strong>Dynamic universe:</strong> up to 300 eligible assets, ranked by liquidity and data quality.</li><li><strong>Multi-timeframe:</strong> 1W, 1D, 4H and 1H swing context.</li><li><strong>Continuous alerts:</strong> only material signal and regime changes, with deduplication.</li><li><strong>Validation:</strong> historical backtesting and prospective paper tracking.</li></ul></div>
+<div><h3>Guardrails</h3><ul><li><strong>Observe only:</strong> no order placement or exchange trading permissions.</li><li><strong>No wallet custody:</strong> no private keys, signing or withdrawals.</li><li><strong>Evidence first:</strong> quantitative facts remain deterministic and traceable.</li><li><strong>Honest uncertainty:</strong> missing or stale data means “unknown”, not a guessed signal.</li><li><strong>Test before trust:</strong> fees, spread, slippage and out-of-sample validation matter.</li></ul></div>
+</div>
+</section>
+<section class="content">
+<div class="section-head"><h2>Build roadmap</h2><p>The MVP is being developed in stages. The first milestone is reliable market data; AI analysis comes after the quantitative foundation exists.</p></div>
+<div class="roadmap">
+<article class="phase"><span class="week">SPRINT 01</span><h3>Foundation & data</h3><p>Project structure, database, provider adapters, Binance public market data and DEX integration boundary.</p></article>
+<article class="phase"><span class="week">SPRINT 02</span><h3>Market scanner</h3><p>Asset discovery, eligibility filters, normalized candles, indicators and market regime classification.</p></article>
+<article class="phase"><span class="week">SPRINT 03</span><h3>Quant engine</h3><p>Initial setup detectors, confluence scoring, invalidation logic and signal lifecycle.</p></article>
+<article class="phase"><span class="week">SPRINT 04</span><h3>Dashboard</h3><p>Market overview, scanner, asset detail, opportunities and signal history.</p></article>
+<article class="phase"><span class="week">SPRINT 05</span><h3>AI intelligence</h3><p>Market analyst, opportunity analyst, news context, risk auditor and daily briefing.</p></article>
+<article class="phase"><span class="week">SPRINT 06</span><h3>Validation</h3><p>Backtesting, walk-forward checks, paper tracking and evaluation of robustness.</p></article>
+</div>
+</section>
+<footer class="footer-cta"><a href="/projects.html">← BACK TO THE LABORATORY</a><span>AN EXPERIMENT IN BETTER MARKET DECISIONS · MIQUEL.ONLINE</span></footer>
+</div>
+</body>
+</html>
