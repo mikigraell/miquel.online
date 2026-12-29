@@ -3,88 +3,71 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Practice — miquel.online</title>
-<meta name="description" content="Professional experience and education in the Practice room of miquel.online.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<meta name="description" content="Professional experience and education.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <style>
+:root{--night:#07121a;--cream:#f6e8bd;--parchment:#f5dca0;--wood:#8b4b28;--gold:#e5ad4c;--pixel:"Press Start 2P",monospace;--body:"VT323",monospace}
 *{box-sizing:border-box}
-:root{--ink:#17221e;--wall:#263b32;--wood:#714a2e;--wood-light:#a87945;--gold:#e5c27b;--paper:#f0dfb8;--muted:#b7b28f;--pixel:"Press Start 2P",monospace;--terminal:"VT323",monospace}
-html,body{width:100%;height:100%;margin:0;overflow:hidden}
-body{font-family:var(--terminal);font-size:20px;color:var(--paper);background:var(--wall) url('/assets/practice-forge.webp') center center/cover no-repeat;image-rendering:pixelated}
-.scene{position:relative;width:100%;height:100vh;height:100svh;overflow:hidden}
-.back{position:absolute;left:clamp(16px,2.4vw,38px);top:clamp(16px,2.5vh,28px);z-index:5;color:var(--gold);text-decoration:none;font:8px/1.8 var(--pixel);letter-spacing:0;text-shadow:2px 2px #17221e}
-.back:hover{color:#fff0c9}
-.board{position:absolute;left:25%;right:7%;top:26%;bottom:7%;padding:clamp(18px,2.2vw,34px) clamp(18px,2.6vw,42px);background:#f0dfb8;border:8px solid #714a2e;outline:4px solid #a87945;box-shadow:0 10px 0 #17221e,inset 0 0 0 4px #e5c27b;overflow:hidden}
-.board:before,.board:after{content:"";position:absolute;left:10px;right:10px;height:7px;background:repeating-linear-gradient(90deg,rgba(130,70,34,.16) 0 4px,transparent 4px 12px);pointer-events:none}
-.board:before{top:9px}.board:after{bottom:9px}
-.board-head{display:flex;align-items:center;justify-content:flex-start;gap:18px;margin:0 0 clamp(16px,2.5vh,28px)}
-.board-head:before,.board-head:after{content:none}
-.board-head h1{margin:0;padding:0;border:0;background:transparent;box-shadow:none;color:#714a2e;font:clamp(12px,1.25vw,17px)/1.8 var(--pixel);letter-spacing:0;text-align:left}
-.section{margin:0 0 clamp(16px,2vh,24px)}
-.section-title{display:flex;align-items:center;gap:12px;margin:0 0 9px;color:#714a2e;font:8px/1.8 var(--pixel);letter-spacing:0}
-.section-title:after{content:"";height:1px;background:#b7834e;flex:1}
-.track-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#a87945 transparent;padding:8px 4px 12px;overscroll-behavior-x:contain}
-.track{display:flex;position:relative;min-width:max-content;gap:0;padding:0 12px 0}
-.track:before{content:"";position:absolute;left:12px;right:12px;top:10px;height:4px;background:#714a2e;box-shadow:0 2px #a87945}
-.event{position:relative;width:clamp(190px,18vw,245px);padding:29px 20px 4px 0;white-space:normal}
-.event:before{content:"";position:absolute;top:4px;left:0;width:13px;height:13px;background:#e5c27b;border:4px solid #714a2e;box-shadow:0 0 0 2px #a87945;z-index:1}
-.event.current:before{background:#d99a37;border-color:#714a2e;box-shadow:0 0 0 3px #e5c27b,0 0 0 5px #a87945}
-.date{margin:0 0 7px;color:#714a2e;font:8px/1.8 var(--pixel);letter-spacing:0}
-.event h3{margin:0 0 5px;font:bold 17px/1.15 Georgia,serif;color:#3c281e}
-.role{margin:0 0 6px;color:#49604b;font:18px/1.2 var(--terminal)}
-.event p:last-child{margin:0;color:#30483a;font:18px/1.25 var(--terminal);max-width:31ch}
-.education .event{width:clamp(200px,19vw,260px)}
-.education .event h3{font-size:15px}
-.education .event p:last-child{display:none}
-.hint{position:absolute;right:22px;bottom:13px;color:#714a2e;font:7px/1.8 var(--pixel);letter-spacing:0}
-@media(max-width:760px){
- body{background-position:34% center}
- .back{top:12px;left:14px}
- .board{left:5%;right:5%;top:19%;bottom:5%;padding:16px 14px;border-width:6px;outline-width:2px}
- .board-head{margin-bottom:18px}
- .board-head h1{font-size:12px;padding:6px 16px}
- .section{margin-bottom:20px}
- .event{width:205px;padding-right:18px}
- .event h3{font-size:19px}
- .event p:last-child{font-size:16px}
- .education .event{width:210px}
- .hint{font-size:8px;right:12px;bottom:8px}
-}
-@media(max-height:650px) and (min-width:761px){
- .board{top:24%;bottom:5%;padding-top:12px;padding-bottom:12px}
- .board-head{margin-bottom:10px}
- .section{margin-bottom:8px}
- .event{padding-top:25px}
- .event p:last-child{font-size:10px}
-}
+html,body{margin:0;min-height:100%;background:var(--night);color:#171a16}
+body{font-family:var(--body);font-size:21px}
+.site-nav{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,3vw,48px);background:#071019;border-bottom:4px solid #27333b;color:var(--cream);position:relative;z-index:5}
+.brand{font:16px var(--pixel);color:var(--cream);text-decoration:none;white-space:nowrap}
+.nav-links{height:100%;display:flex;align-items:stretch;gap:clamp(12px,2vw,34px)}
+.nav-links a{display:flex;align-items:center;gap:12px;padding:0 6px;color:var(--cream);text-decoration:none;font:9px/1.5 var(--pixel);border-bottom:5px solid transparent;padding-top:5px}
+.nav-links a.active{border-color:#e58b26}
+.nav-links img{width:28px;height:28px;object-fit:contain;image-rendering:pixelated}
+.scene{position:relative;min-height:calc(100svh - 70px);overflow:hidden;background:#14251f url('/assets/practice-forge.webp') center center/cover no-repeat;image-rendering:pixelated}
+.scene:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,12,15,.05),rgba(5,12,15,.12) 42%,rgba(5,12,15,.02));pointer-events:none}
+.page-title{position:absolute;left:clamp(20px,2.4vw,40px);top:22px;display:flex;align-items:center;gap:14px;color:var(--cream);font:clamp(12px,1.3vw,18px)/1.6 var(--pixel);text-shadow:3px 3px #101a1a;z-index:2}
+.page-title img{width:72px;height:72px;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(3px 3px 0 #111)}
+.cv-content{position:relative;z-index:1;width:min(34vw,560px);min-width:440px;margin-left:42%;padding:clamp(92px,10vh,124px) 0 42px;display:grid;gap:18px}
+.paper-card{position:relative;background:linear-gradient(180deg,#ffe9b7,#f4d899);border:4px solid #8e542d;outline:2px solid #e8b866;box-shadow:5px 6px 0 rgba(12,13,12,.72),inset 0 0 0 3px rgba(255,249,220,.45);padding:22px 26px 20px;color:#171a16}
+.paper-card:before{content:"";position:absolute;top:-11px;left:28px;width:150px;height:24px;background:#ffdf9a;border:3px solid #8e542d;box-shadow:2px 2px 0 rgba(0,0,0,.2);clip-path:polygon(5% 0,95% 0,100% 25%,96% 100%,4% 100%,0 25%)}
+.card-label{position:absolute;top:-7px;left:54px;margin:0;font:8px/1.5 var(--pixel);z-index:1;color:#171a16}
+.paper-card h2{margin:7px 0 4px;font:clamp(16px,1.55vw,22px)/1.35 var(--body);font-weight:bold;letter-spacing:.2px}
+.paper-card p{margin:0;font:clamp(15px,1.35vw,19px)/1.25 var(--body)}
+.paper-card .sub{font-size:17px}
+.timeline{list-style:none;padding:0;margin:6px 0 0 6px;position:relative}
+.timeline:before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:3px;background:#704323}
+.timeline li{position:relative;padding:0 0 12px 28px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:before{content:"";position:absolute;left:-1px;top:6px;width:10px;height:10px;border:3px solid #171a16;border-radius:50%;background:#e8ad4c}
+.timeline strong{display:block;font: bold clamp(15px,1.4vw,19px)/1.2 var(--body)}
+.timeline span{display:block;font:17px/1.2 var(--body)}
+@media(max-width:900px){.site-nav{height:auto;min-height:62px;flex-wrap:wrap;gap:8px;padding:12px 18px}.brand{font-size:12px}.nav-links{height:46px;gap:10px}.nav-links a{font-size:7px;gap:5px}.nav-links img{width:21px;height:21px}.scene{min-height:calc(100svh - 112px);background-position:34% center}.page-title{top:14px;left:16px}.page-title img{width:54px;height:54px}.cv-content{width:min(54vw,540px);min-width:0;margin-left:auto;margin-right:4%;padding-top:100px;gap:13px}.paper-card{padding:18px 20px 16px}.paper-card h2{font-size:19px}}
+@media(max-width:620px){.site-nav{display:block;padding:12px 14px 0}.brand{display:block;margin-bottom:10px}.nav-links{justify-content:space-between;width:100%;gap:3px}.nav-links a{font-size:6px;padding:0 3px;gap:3px}.nav-links img{width:17px;height:17px}.scene{min-height:calc(100svh - 98px);padding:90px 14px 30px;background-position:32% center;background-attachment:fixed}.scene:before{background:rgba(5,12,15,.24)}.page-title{top:12px;left:14px;font-size:11px}.page-title img{width:46px;height:46px}.cv-content{width:100%;margin:0;padding:0;gap:13px}.paper-card{padding:18px 18px 16px}.paper-card h2{font-size:20px}.paper-card p,.timeline span{font-size:17px}.timeline strong{font-size:18px}}
 </style>
 </head>
 <body>
+<header class="site-nav">
+<a class="brand" href="/">miquel.online</a>
+<nav class="nav-links" aria-label="Main navigation">
+<a href="/" ><span>⌂</span> CREATE</a>
+<a class="active" href="/practice.html"><img src="/assets/forge.png" alt=""> PRACTICE</a>
+<a href="/passions.html"><img src="/assets/heart.png" alt=""> PASSIONS</a>
+<a href="/projects.html"><img src="/assets/alchemy.png" alt=""> PROJECTS</a>
+</nav>
+</header>
 <main class="scene">
-<a class="back" href="/">← LEAVE WORKSHOP</a>
-<section class="board" aria-label="Curriculum vitae timeline">
-<header class="board-head"><h1>PRACTICE</h1></header>
-<section class="section" aria-labelledby="experience-title">
-<h2 class="section-title" id="experience-title">EXPERIENCE</h2>
-<div class="track-wrap" tabindex="0" aria-label="Horizontal timeline of professional experience">
-<div class="track">
-<article class="event current"><p class="date">02 APR 2025 — PRESENT</p><h3>Nebius</h3><p class="role">Legal Counsel</p><p>Working at the intersection of intellectual property, technology and AI infrastructure.</p></article>
-<article class="event"><p class="date">JAN 2022 — JUN 2024</p><h3>Baker McKenzie</h3><p class="role">Associate · IPTech Department</p><p>Advised international clients on trademarks, IP rights, disputes, agreements and data protection.</p></article>
-<article class="event"><p class="date">JAN 2021 — DEC 2021</p><h3>Roca Junyent</h3><p class="role">Intern · Intellectual Property</p><p>Copyright and trademark infringement, opposition proceedings, IP contracts and licensing.</p></article>
-<article class="event"><p class="date">MAR 2020 — JUN 2020</p><h3>DAE Gabinet Laboral</h3><p class="role">Legal Assistant</p><p>Employment regulation procedures, self-employment subsidies and unemployment benefits.</p></article>
-<article class="event"><p class="date">SEP 2019 — DEC 2019</p><h3>Blanco y Negro Music</h3><p class="role">Intern · Publishing Department</p><p>Music publishing catalogues, copyright ownership, licensing and label agreements.</p></article>
-<article class="event"><p class="date">JUN 2019 — JUL 2019</p><h3>LT-Legal</h3><p class="role">Intern · Intellectual Property</p><p>Trademark applications, patent infringement matters and data protection actions.</p></article>
-</div></div></section>
-<section class="section education" aria-labelledby="education-title">
-<h2 class="section-title" id="education-title">EDUCATION</h2>
-<div class="track-wrap" tabindex="0" aria-label="Horizontal timeline of education">
-<div class="track">
-<article class="event"><p class="date">SEP 2020 — OCT 2021</p><h3>ESADE Business &amp; Law School</h3><p class="role">Double Master · Legal Practice and ICT Law, Social Networks &amp; Intellectual Property</p></article>
-<article class="event"><p class="date">SEP 2015 — MAY 2020</p><h3>ESADE Business &amp; Law School</h3><p class="role">Law Degree and Bachelor in Global Governance</p></article>
-<article class="event"><p class="date">JAN 2020 — MAY 2020</p><h3>Benjamin N. Cardozo School of Law</h3><p class="role">Exchange Programme · US Law, Music Law, Copyright, Design &amp; Art Law</p></article>
-<article class="event"><p class="date">JUN 2018</p><h3>Fletcher School of Diplomacy</h3><p class="role">International Use of Force and Peace Operations</p></article>
-<article class="event"><p class="date">SEP 2011 — JUN 2017</p><h3>Municipal Conservatory of Barcelona</h3><p class="role">Professional Grade · Clarinet</p></article>
-</div></div></section>
-<p class="hint">SCROLL HORIZONTALLY TO EXPLORE →</p>
-</section>
+<div class="page-title"><img src="/assets/forge.png" alt=""><span>PRACTICE</span></div>
+<div class="cv-content">
+<section class="paper-card"><p class="card-label">CURRENT ROLE</p><h2>Legal Counsel @ Nebius ↗</h2><p class="sub">IP · Technology · AI Infrastructure</p></section>
+<section class="paper-card"><p class="card-label">EXPERIENCE</p><ul class="timeline">
+<li><strong>Nebius — Legal Counsel</strong><span>2025 — Present</span></li>
+<li><strong>Baker McKenzie — Associate</strong><span>2022 — 2024</span></li>
+<li><strong>Roca Junyent — Intern</strong><span>2021</span></li>
+<li><strong>DAE Gabinet Laboral — Legal Assistant</strong><span>2020</span></li>
+<li><strong>Blanco y Negro Music — Intern</strong><span>2019</span></li>
+<li><strong>LT-Legal — Intern</strong><span>2019</span></li>
+</ul></section>
+<section class="paper-card"><p class="card-label">EDUCATION</p><ul class="timeline">
+<li><strong>M.Sc. in ICT and Intellectual Property</strong><span>ESADE Business &amp; Law School</span></li>
+<li><strong>Law Degree</strong><span>ESADE Business &amp; Law School</span></li>
+<li><strong>Benjamin N. Cardozo School of Law</strong><span>Exchange programme</span></li>
+<li><strong>Fletcher School</strong><span>International relations programme</span></li>
+<li><strong>Municipal Conservatory of Barcelona</strong><span>Clarinet</span></li>
+</ul></section>
+</div>
 </main>
 </body></html>
