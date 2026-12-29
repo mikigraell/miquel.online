@@ -4,47 +4,48 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Practice — miquel.online</title>
 <meta name="description" content="Professional experience and education in the Practice room of miquel.online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-:root{--ink:#39251c;--rust:#8d4827;--gold:#e5b46d;--paper:#f4d49b;--muted:#795c42;--line:#b47b45}
+:root{--ink:#17221e;--wall:#263b32;--wood:#714a2e;--wood-light:#a87945;--gold:#e5c27b;--paper:#f0dfb8;--muted:#b7b28f;--pixel:"Press Start 2P",monospace;--terminal:"VT323",monospace}
 html,body{width:100%;height:100%;margin:0;overflow:hidden}
-body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:#33231f url('/assets/practice-forge.svg') center center/cover no-repeat}
+body{font-family:var(--terminal);font-size:20px;color:var(--paper);background:var(--wall) url('/assets/practice-pixel-forge.svg') center center/cover no-repeat;image-rendering:pixelated}
 .scene{position:relative;width:100%;height:100vh;height:100svh;overflow:hidden}
-.back{position:absolute;left:clamp(16px,2.4vw,38px);top:clamp(16px,2.5vh,28px);z-index:5;color:#f5d69c;text-decoration:none;font:700 10px/1.4 ui-monospace,monospace;letter-spacing:1px;text-shadow:2px 2px #321d16}
+.back{position:absolute;left:clamp(16px,2.4vw,38px);top:clamp(16px,2.5vh,28px);z-index:5;color:var(--gold);text-decoration:none;font:8px/1.8 var(--pixel);letter-spacing:0;text-shadow:2px 2px #17221e}
 .back:hover{color:#fff0c9}
-.board{position:absolute;left:25%;right:7%;top:26%;bottom:7%;padding:clamp(18px,2.2vw,34px) clamp(18px,2.6vw,42px);background:linear-gradient(180deg,#f9dfa9 0%,#edc27f 100%);border:9px solid #8b4b28;outline:4px solid #d69a55;box-shadow:0 10px 0 #3b241b, inset 0 0 0 4px rgba(255,244,204,.45),inset 0 0 28px rgba(130,72,32,.18);overflow:hidden}
+.board{position:absolute;left:25%;right:7%;top:26%;bottom:7%;padding:clamp(18px,2.2vw,34px) clamp(18px,2.6vw,42px);background:#f0dfb8;border:8px solid #714a2e;outline:4px solid #a87945;box-shadow:0 10px 0 #17221e,inset 0 0 0 4px #e5c27b;overflow:hidden}
 .board:before,.board:after{content:"";position:absolute;left:10px;right:10px;height:7px;background:repeating-linear-gradient(90deg,rgba(130,70,34,.16) 0 4px,transparent 4px 12px);pointer-events:none}
 .board:before{top:9px}.board:after{bottom:9px}
 .board-head{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 0 clamp(16px,2.5vh,28px)}
 .board-head:before,.board-head:after{content:"";height:3px;flex:1;max-width:180px;background:#a86a38;box-shadow:0 3px #dca35d}
-.board-head h1{margin:0;padding:7px 25px;border:4px solid #9a5a31;background:#f6d69d;box-shadow:3px 3px 0 #c18a4f;font:bold clamp(18px,2.1vw,29px)/1.1 Georgia,serif;letter-spacing:2px;text-align:center}
+.board-head h1{margin:0;padding:7px 25px;border:4px solid #714a2e;background:#e5c27b;box-shadow:4px 4px 0 #a87945;font:clamp(13px,1.5vw,20px)/1.8 var(--pixel);letter-spacing:0;text-align:center}
 .section{margin:0 0 clamp(16px,2vh,24px)}
-.section-title{display:flex;align-items:center;gap:12px;margin:0 0 9px;color:#8d4827;font:700 10px/1.3 ui-monospace,monospace;letter-spacing:2px}
+.section-title{display:flex;align-items:center;gap:12px;margin:0 0 9px;color:#714a2e;font:8px/1.8 var(--pixel);letter-spacing:0}
 .section-title:after{content:"";height:1px;background:#b7834e;flex:1}
-.track-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#a96d3c transparent;padding:8px 4px 12px;overscroll-behavior-x:contain}
+.track-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#a87945 transparent;padding:8px 4px 12px;overscroll-behavior-x:contain}
 .track{display:flex;position:relative;min-width:max-content;gap:0;padding:0 12px 0}
-.track:before{content:"";position:absolute;left:12px;right:12px;top:10px;height:4px;background:#8e522e;box-shadow:0 2px #d8a15c}
+.track:before{content:"";position:absolute;left:12px;right:12px;top:10px;height:4px;background:#714a2e;box-shadow:0 2px #a87945}
 .event{position:relative;width:clamp(190px,18vw,245px);padding:29px 20px 4px 0;white-space:normal}
-.event:before{content:"";position:absolute;top:4px;left:0;width:13px;height:13px;background:#f7d99e;border:4px solid #8e522e;box-shadow:0 0 0 2px #e8bb78;z-index:1}
-.event.current:before{background:#e87826;border-color:#78381e;box-shadow:0 0 0 3px #f7d99e,0 0 0 5px #a95a2e}
-.date{margin:0 0 7px;color:#8a4c29;font:700 9px/1.45 ui-monospace,monospace;letter-spacing:.5px}
+.event:before{content:"";position:absolute;top:4px;left:0;width:13px;height:13px;background:#e5c27b;border:4px solid #714a2e;box-shadow:0 0 0 2px #a87945;z-index:1}
+.event.current:before{background:#d99a37;border-color:#714a2e;box-shadow:0 0 0 3px #e5c27b,0 0 0 5px #a87945}
+.date{margin:0 0 7px;color:#714a2e;font:8px/1.8 var(--pixel);letter-spacing:0}
 .event h3{margin:0 0 5px;font:bold 17px/1.15 Georgia,serif;color:#3c281e}
-.role{margin:0 0 6px;color:#68452d;font:700 10px/1.4 Arial,sans-serif}
-.event p:last-child{margin:0;color:#684f3a;font:11px/1.45 Arial,sans-serif;max-width:31ch}
+.role{margin:0 0 6px;color:#49604b;font:18px/1.2 var(--terminal)}
+.event p:last-child{margin:0;color:#30483a;font:18px/1.25 var(--terminal);max-width:31ch}
 .education .event{width:clamp(200px,19vw,260px)}
 .education .event h3{font-size:15px}
 .education .event p:last-child{display:none}
-.hint{position:absolute;right:22px;bottom:13px;color:#8c613b;font:9px ui-monospace,monospace;letter-spacing:.7px}
+.hint{position:absolute;right:22px;bottom:13px;color:#714a2e;font:7px/1.8 var(--pixel);letter-spacing:0}
 @media(max-width:760px){
  body{background-position:34% center}
  .back{top:12px;left:14px}
  .board{left:5%;right:5%;top:19%;bottom:5%;padding:16px 14px;border-width:6px;outline-width:2px}
  .board-head{margin-bottom:18px}
- .board-head h1{font-size:19px;padding:6px 16px}
+ .board-head h1{font-size:12px;padding:6px 16px}
  .section{margin-bottom:20px}
  .event{width:205px;padding-right:18px}
- .event h3{font-size:16px}
- .event p:last-child{font-size:10px}
+ .event h3{font-size:19px}
+ .event p:last-child{font-size:16px}
  .education .event{width:210px}
  .hint{font-size:8px;right:12px;bottom:8px}
 }
